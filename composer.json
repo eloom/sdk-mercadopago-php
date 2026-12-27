@@ -1,5 +1,5 @@
 {
-    "name": "eloom/sdk-mercado-pago-php",
+    "name": "eloom/sdk-mercadopago-php",
     "description": "The MercadoPago REST API. Please see https://www.mercadopago.com/developers for more details.",
     "keywords": [
         "openapitools",
